@@ -259,5 +259,5 @@ At the moment there is no easy way of stopping a run launch on the Bela. You can
 
 You can also **Debug** the Release version, this will allow you to halt the launch from the debug menu. There will be some overhead on the Bela with this approach as the gdbserver will be loaded using RAM and a small amount of CPU. Unless you are really near the edge of RAM/CPU usage this is the recommended approach.
 
-You could also add ``make --makefile=/root/Bela/Makefile stop`` to the **Pre-Build** or **Post-Build** steps for the Release version so that when you build it any launch will be killed.
+You could also add ``ssh root@192.168.7.2 make --makefile=/root/Bela/Makefile stop`` to the **Pre-Build** or **Post-Build** steps for the Release version so that when you build it any launch will be killed.
 
