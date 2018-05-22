@@ -4,13 +4,6 @@
 
 # Compiling Bela projects in Eclipse
 
-.cproject
-.settings/language.settings.xml
-.settings/org.eclipse.cdt.core.prefs
-
-
-
-
 All the following commands need to be run from your Linux or OS X machine from a terminal.
 
 Bela needs to be connected, turned on and accessible over the network on 192.168.7.2. 
@@ -37,7 +30,7 @@ ssh root@192.168.7.2 mkdir -p BelaRemote/Release
 
 
 
-##Install Cross Compiler
+## Install Cross Compiler
 
 Next we need to install the cross compiler on the host:
 
