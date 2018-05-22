@@ -161,7 +161,9 @@ Right click the Bela project in the Project Explorer to get menu then choose **D
 
 Double click **C/C++ Remote Application**
 
-Set the following fields on the Main tab:
+Set the following fields on the **Main** tab:
+
+[[/Images/ECLIPSE/DebugMain.png]]
 
 **C/C++ Application** ``Debug/Bela``
 
@@ -187,7 +189,7 @@ Click on **password based authentication** to select it.
 
 Click **Finish**
 
-[[/Images/ECLIPSE/DebugMain.png]]
+
 
 
 Now click on Debugger tab
