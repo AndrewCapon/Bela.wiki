@@ -78,7 +78,7 @@ git checkout dev-modular
 
 ## Create Bela Sysroot
 
-Next we need to create a minimum sysroot on the host that will contain the includes and libraries we need to build, this will be stored in /usr/local/linaro/BelaSysroot.
+Next we need to create a minimum sysroot on the host that will contain the includes and libraries we need to build, this will be stored in ``/usr/local/linaro/BelaSysroot``.
 
 There is a script to sync these files from the Bela:
 
