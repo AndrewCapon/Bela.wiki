@@ -173,7 +173,9 @@ Set the following fields on the **Main** tab:
 
 **Commands to execute before application** ``make --makefile=/root/Bela/Makefile stop``
 
-Now click the **New…** button to the right of **Connection**:
+Now click the **New…** button to the right of **Connection** and set up like this:
+
+[[/Images/ECLIPSE/EditConnection.png]]
 
 Set **Connection type** to ``SSH`` and click **OK**
 
