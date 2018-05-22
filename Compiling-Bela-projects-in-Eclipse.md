@@ -253,7 +253,7 @@ In menu **Eclipse->Preferences** choose **Run/Debug->Launching** make sure **Ter
 
 ## Notes
 
-You will now be able to run and debug both Release and Debug builds using the **Run** and *8Debug** toolbar icons at the top, if you pull them down you will see the "Bela Debug" and "Bela Release" options.
+You will now be able to run and debug both Release and Debug builds using the **Run** and **Debug** toolbar icons at the top, if you pull them down you will see the "Bela Debug" and "Bela Release" options.
 
 At the moment there is no easy way of stopping a run launch on the Bela. You can use the SSH shell we set up to run ``make --makefile=/root/Bela/Makefile stop`` which will stop the launch.
 
