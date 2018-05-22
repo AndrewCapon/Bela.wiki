@@ -251,7 +251,7 @@ In menu **Eclipse->Preferences** choose **Run/Debug->Launching** make sure **Ter
 
 
 
-## Notes
+## Eclipse Notes
 
 You will now be able to run and debug both Release and Debug builds using the **Run** and **Debug** toolbar icons at the top, if you pull them down you will see the "Bela Debug" and "Bela Release" options.
 
@@ -262,3 +262,22 @@ You can also **Debug** the Release version, this will allow you to halt the laun
 You could also add ``ssh root@192.168.7.2 make --makefile=/root/Bela/Makefile stop`` to the **Pre-Build** or **Post-Build** steps for the Release version so that when you build it any launch will be killed.
 
 Running or debugging will also kill the running process.
+
+
+### Selecting different Bela examples within the Eclipse project
+
+The Eclipse project contains several examples within the `examples` directory. User-generated projects can be stored anywhere, as long as each project is in a stand-alone folder. Follow these steps to choose which project to compile:
+
+* Only one of the folders containing a project should be enabled at a time. This one will be in solid black text; the remainder will be grey.
+* Right-click on the folder which is currently enabled (solid black). Choose _Resource Configurations -> Exclude from Build..._
+* Click _Select All_ to disable the code in this folder. Click _OK_.
+* Now right-click on the folder which you want to enable. Choose _Resource Configurations -> Exclude from Build..._
+* Click _Deselect All_ to enable the code in this folder. Click _OK_.
+
+### Creating a new executable within the Bela project
+
+Duplicate one of the existing project folders using the following steps:
+
+* Right-click the project folder you want to duplicate and select _Copy_.
+* Right-click on the `projects` folder and select _Paste_. It will ask you to type in a new name.
+* Follow the steps above (_Resource Configurations_) to enable compiling this new project rather than any of the others.
