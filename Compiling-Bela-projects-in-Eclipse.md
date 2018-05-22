@@ -258,6 +258,7 @@ Use the menu **Window->Show View->Other** and then **General->Internal Web Brows
 
 You can then enter ``http://192.168.7.2/scope/`` in the web address and the scope will be displayed.
 
+[[/Images/ECLIPSE/BelaScope.png]]
 
 ## Eclipse Notes
 
