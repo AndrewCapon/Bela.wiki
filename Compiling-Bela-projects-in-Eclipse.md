@@ -10,6 +10,8 @@ Bela needs to be connected, turned on and accessible over the network on 192.168
 
 Note: If your Bela is using a different IP address you need to change any commands that connect to Bela, you will also need to change the SyncBelaSysroot.sh script and any IP address settings in Eclipse.
 
+
+
 ## Prerequisites
 
 You need Eclipse IDE for C/C++ installed on the Host. 
@@ -17,6 +19,7 @@ You need Eclipse IDE for C/C++ installed on the Host.
 This setup is all tested on Eclipse Oxygen 3a.
 
 You can install this from here : http://www.eclipse.org/downloads/packages/eclipse-ide-cc-developers/oxygen3a
+
 
 
 ## Prepare Bela
