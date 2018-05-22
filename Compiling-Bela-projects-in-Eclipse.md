@@ -55,9 +55,9 @@ rm -r gcc-linaro-6.3.1-2017.02-x86_64_arm-linux-gnueabihf.tar.xz
 mkdir /usr/local/linaro
 sudo chmod 777 /usr/local/linaro/
 cd /usr/local/linaro
-wget <link>arm-belt-linux-gnueabihf.zip
-unzip arm-belt-linux-gnueabihf.zip
-rm arm-belt-linux-gnueabihf.zip
+wget <link>arm-bela-linux-gnueabihf.zip
+unzip arm-bela-linux-gnueabihf.zip
+rm arm-bela-linux-gnueabihf.zip
 ```
 
 ## Get Bela Code
