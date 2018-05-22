@@ -94,6 +94,14 @@ chmod +x SyncBelaSysroot.sh
 
 Eclipse doesn’t let us save remote debug settings in the project, only in the workspace, unfortunately workspaces containing projects are not designed to be easily shareable as they only support absolute paths for files.
 
+After these setup steps are completed you will be able to do the following from Eclipse:
+
+* Copy files between Bela and your Host
+* Use a SSH shell to the Bela
+* Build Debug and Release builds
+* Run Debug and Release Builds on Bela
+* Debug Debug and Release Builds on Bela
+
 Please follow the following steps to setup Eclipse:
 
 ### Import the Bela project
