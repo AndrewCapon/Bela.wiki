@@ -1,4 +1,4 @@
-**NOTE: Preliminary version for new Eclipse project**
+**NOTE: Preliminary version for new Eclipse project on dev branch**
 
 **Contributions to this page are welcome: any GitHub user can edit the wiki.**
 
@@ -69,7 +69,7 @@ rm arm-bela-linux-gnueabihf.zip
 ```
 mkdir <your working directory>
 cd <your working directory>
-git clone https://github.com/AndrewCapon/Bela.git
+git clone https://github.com/BelaPlatform/Bela.git
 cd Bela
 git checkout dev-modular
 ```
