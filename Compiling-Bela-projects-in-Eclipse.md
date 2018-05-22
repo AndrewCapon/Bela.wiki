@@ -46,7 +46,7 @@ mv gcc-linaro-6.3.1-2017.02-x86_64_arm-linux-gnueabihf arm-bela-linux-gnueabihf
 rm -r gcc-linaro-6.3.1-2017.02-x86_64_arm-linux-gnueabihf.tar.xz
 ```
 
-###For OS X:
+### For OS X:
 
 ```
 mkdir /usr/local/linaro
