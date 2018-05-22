@@ -261,3 +261,4 @@ You can also **Debug** the Release version, this will allow you to halt the laun
 
 You could also add ``ssh root@192.168.7.2 make --makefile=/root/Bela/Makefile stop`` to the **Pre-Build** or **Post-Build** steps for the Release version so that when you build it any launch will be killed.
 
+Running or debugging will also kill the running process.
