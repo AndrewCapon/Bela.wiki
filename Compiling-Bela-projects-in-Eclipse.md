@@ -100,15 +100,15 @@ Please follow the following steps to setup Eclipse:
 
 
 
-MENU **File->Import**
+Select menu **File->Import**
 
-General->Existing Projects into Workspace
+In the Import dialog expand **General** and choose **Existing Projects into Workspace**
 
-Select root directory - Browse to Bela folder in your working folder
+Click the **Browse** button to the right of **Select root directory** and then browse to the Bela folder in your working folder.
 
 Bela should appear in Projects box.
 
-Click Finish
+Click **Finish**
 
 The project will be imported and indexed, you can see the progress in the bottom right corner of the eclipse window.
 
