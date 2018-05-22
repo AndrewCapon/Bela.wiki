@@ -86,7 +86,11 @@ chmod +x SyncBelaSysroot.sh
 
 
 
-##Setup Eclipse
+
+
+
+
+## Setup Eclipse
 
 Eclipse doesn’t let us save remote debug settings in the project, only in the workspace, unfortunately workspaces containing projects are not designed to be easily shareable as they only support absolute paths for files.
 
