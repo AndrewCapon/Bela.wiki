@@ -94,7 +94,7 @@ chmod +x SyncBelaSysroot.sh
 
 Eclipse doesn’t let us save remote debug settings in the project, only in the workspace, unfortunately workspaces containing projects are not designed to be easily shareable as they only support absolute paths for files.
 
-After these setup steps are completed you will be able to do the following from Eclipse:
+After these setup steps are completed you will be able to do the following from within Eclipse:
 
 * Copy files between Bela and your Host
 * Use a SSH shell to the Bela
@@ -155,38 +155,39 @@ You should also be able to right click on **Ssh Shells** to bring up the menu an
 
 ### Set up Debug
 
-Go back to the C++ perspective using the little button top right or Window->Perspective->Open Perspective->other and then double click “C/C++”
+Go back to the **C++ Perspective using** the little button top right or **Window->Perspective->Open Perspective->other** and then double click **C/C++**
 
-Right click the Bela project in the Project Explorer to get menu then choose “Debug As->Debug Configurations”
+Right click the Bela project in the Project Explorer to get menu then choose **Debug As->Debug Configurations**
 
-Double click “C/C++ Remote Application”
+Double click **C/C++ Remote Application**
 
 Set the following fields on the Main tab:
 
-C/C++ Application: Debug/Bela
+**C/C++ Application** ``Debug/Bela``
 
-Build Configuration: Debug
+**Build Configuration** ``Debug``
 
-Remote Absolute File Path for C/C++ Application: /root/BelaRemote/Debug/Bela
+**Remote Absolute File Path for C/C++ Application** ``/root/BelaRemote/Debug/Bela``
 
-Commands to execute before application: make --makefile=/root/Bela/Makefile stop
+**Commands to execute before application** ``make --makefile=/root/Bela/Makefile stop``
 
-Now click the “New…” button to the right of Connection:
+Now click the **New…** button to the right of **Connection**:
 
-Connection type: to SSH and click “OK”
+Set **Connection type** to ``SSH`` and click **OK**
 
 Set the following fields:
 
-Connection Name: Bela
+**Connection Name** ``Bela``
 
-Host: 192.168.7.2
+**Host** ``192.168.7.2``
 
-User: root
+**User** ``root``
 
-Click on “password based authentication” to select it.
+Click on **password based authentication** to select it.
 
-click “Finish”
+Click **Finish**
 
+[[/Images/ECLIPSE/DebugMain.png]]
 
 
 Now click on Debugger tab
@@ -240,7 +241,7 @@ You will now be able to run and debug both Release and Debug builds using the to
 
 ### Test Image
 
-[[/Images/ECLIPSE/DebugMain.png]]
+
 [[/Images/ECLIPSE/DebugCommon.png]]
 
 
