@@ -21,6 +21,8 @@ This setup is all tested on Eclipse Oxygen 3a.
 You can install this from here : http://www.eclipse.org/downloads/packages/eclipse-ide-cc-developers/oxygen3a
 
 
+***
+
 
 ## Prepare Bela
 
@@ -31,7 +33,7 @@ ssh root@192.168.7.2 mkdir -p BelaRemote/Debug
 ssh root@192.168.7.2 mkdir -p BelaRemote/Release
 ```
 
-
+***
 
 ## Install Cross Compiler
 
@@ -60,6 +62,8 @@ unzip arm-bela-linux-gnueabihf.zip
 rm arm-bela-linux-gnueabihf.zip
 ```
 
+***
+
 ## Get Bela Code
 
 ```
@@ -70,6 +74,7 @@ cd Bela
 git checkout dev-modular
 ```
 
+***
 
 ## Create Bela Sysroot
 
@@ -86,7 +91,7 @@ chmod +x SyncBelaSysroot.sh
 
 
 
-
+***
 
 
 
