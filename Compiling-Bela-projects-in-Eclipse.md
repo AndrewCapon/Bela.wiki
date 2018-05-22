@@ -129,18 +129,20 @@ Right click **Local** in Remote Systems to get menu then choose **New->Connectio
 Choose **SSH Only** then click **Next>**
 
 Set **Host name** to ``192.168.7.2``
+
 Set **Connection Name** to: ``Bela``
+
 Click **Finish**
 
-Right click “Bela” to open menu then choose “Properties”
+Right click **Bela** in the **Remote System** view on the left to open menu then choose **Properties**
 
-Set “Default User ID” to root. For some reason you have to press the little back arrow to the left of the username to be able to change it.
+Set **Default User ID** to ``root``. _For some reason you have to press the little back arrow to the left of the username to be able to change it._
 
-Click “Apply and Close”
+Click **Apply and Close**
 
-You should now be able to expand “My Home” or “Root” to see your files on the Bela, you can use this view to copy things to and fro your host machine.
+You should now be able to expand **My Home** or **Root** to see your files on the Bela, you can use this view to copy files between the host machine and Bela.
 
-You should also be able to right click on “Ssh Shells” to bring up the menu and choose “Launch Shell” to open up a shell in Eclipse.
+You should also be able to right click on **Ssh Shells** to bring up the menu and choose **Launch Shell** to open up a shell in Eclipse.
 
 
 ### Set up Debug
