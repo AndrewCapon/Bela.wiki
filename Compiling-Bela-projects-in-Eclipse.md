@@ -8,6 +8,7 @@
 ### Test Image
 
 [[/Images/ECLIPSE/DebugMain.png]]
+[[/Images/ECLIPSE/DebugCommon.png]]
 
 
 
