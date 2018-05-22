@@ -120,17 +120,17 @@ Right click the Bela project in the Project Explorer to get menu then choose Bui
 
 ### Set up Remote System Explorer
 
-Window->Perspective->Open Perspective->other
+Select menu **Window->Perspective->Open Perspective->Other**
 
-Double click Remote System Explorer
+Double click **Remote System Explorer**
 
-Right click “Local” in Remote Systems to get menu then choose New->Connection
+Right click **Local** in Remote Systems to get menu then choose **New->Connection**
 
-Choose “SSH Only” then “Next>”
+Choose **SSH Only** then click **Next>**
 
-Set Host name to: 192.168.7.2
-Set Connection Name to: Bela
-Click Finish
+Set **Host name** to ``192.168.7.2``
+Set **Connection Name** to: ``Bela``
+Click **Finish**
 
 Right click “Bela” to open menu then choose “Properties”
 
