@@ -250,6 +250,14 @@ Click on **Apply** then on **Close**.
 In menu **Eclipse->Preferences** choose **Run/Debug->Launching** make sure **Terminate and Relaunch while launching** at the bottom is ticked.
 
 
+### Setup oscilloscope
+
+You can display the oscilloscope in a window with Eclipse.
+
+Use the menu **Window->Show View->Other** and then **General->Internal Web Browser**
+
+You can then enter ``http://192.168.7.2/scope/`` in the web address and the scope will be displayed.
+
 
 ## Eclipse Notes
 
