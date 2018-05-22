@@ -191,18 +191,26 @@ Click **Finish**
 
 
 
-
-Now click on Debugger tab
-
-Set Gdb Debugger to /usr/local/linaro/arm-bela-linux-gnueabihf/bin/arm-linux-gnueabihf-gdb
+***
 
 
-Enable "Non-Stop mode"
+Set the following fields on the **Debugger** tab:
 
-Enable "Force thread list update on suspend"
+[[/Images/ECLIPSE/DebugDebugger.png]]
+
+**Gdb Debugger** ``/usr/local/linaro/arm-bela-linux-gnueabihf/bin/arm-linux-gnueabihf-gdb``
+
+Enable **Non-Stop mode**
+
+Enable **Force thread list update on suspend**
 
 
-Now click on Common tab.
+***
+
+
+Set the following fields on the **Common** tab:
+
+[[/Images/ECLIPSE/DebugCommon.png]]
 
 In "Display in favourites menu" click the tick box next to both debug and release then click on "apply" then on "Close".
 
