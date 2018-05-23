@@ -258,12 +258,15 @@ Use the menu **Window->Show View->Other** and then **General->Internal Web Brows
 
 You can then enter ``http://192.168.7.2/scope/`` in the web address and the scope will be displayed.
 
+[[/Images/ECLIPSE/BelaScope.png]]
 
 ## Eclipse Notes
 
 You will now be able to run and debug both Release and Debug builds using the **Run** and **Debug** toolbar icons at the top, if you pull them down you will see the "Bela Debug" and "Bela Release" options.
 
 At the moment there is no easy way of stopping a run launch on the Bela. You can use the SSH shell we set up to run ``make --makefile=/root/Bela/Makefile stop`` which will stop the launch.
+
+You can also use the inbuilt web browser to connect to the Bela and the **stop** button in the web interface will work.
 
 You can also **Debug** the Release version, this will allow you to halt the launch from the debug menu. There will be some overhead on the Bela with this approach as the gdbserver will be loaded using RAM and a small amount of CPU. Unless you are really near the edge of RAM/CPU usage this is the recommended approach.
 
